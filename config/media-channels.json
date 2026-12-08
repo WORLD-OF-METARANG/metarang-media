@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "sync_interval_minutes": 30,
   "external_api_base": "https://api.metarang.com",
   "channels": [
@@ -10,33 +10,38 @@
       "enabled": true
     },
     {
-      "id": "youtube",
-      "platform": "youtube",
-      "handle": "",
-      "enabled": true
-    },
-    {
-      "id": "telegram",
-      "platform": "telegram",
-      "handle": "",
+      "id": "instagram",
+      "platform": "instagram",
+      "handle": "@metaverse_rang",
+      "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true
     },
     {
       "id": "linkedin",
       "platform": "linkedin",
-      "handle": "",
+      "handle": "metaverse-rang",
+      "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true
     },
     {
-      "id": "instagram",
-      "platform": "instagram",
-      "handle": "",
+      "id": "youtube",
+      "platform": "youtube",
+      "handle": "@metargb",
+      "url": "https://www.youtube.com/@metargb",
       "enabled": true
     },
     {
-      "id": "x_twitter",
-      "platform": "x",
-      "handle": "",
+      "id": "medium",
+      "platform": "medium",
+      "handle": "@metarang.iran",
+      "url": "https://medium.com/@metarang.iran",
+      "enabled": true
+    },
+    {
+      "id": "substack",
+      "platform": "substack",
+      "handle": "metarangiran",
+      "url": "https://metarangiran.substack.com/",
       "enabled": true
     }
   ]
