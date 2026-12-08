@@ -1,9 +1,9 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-08T07:04:20.287Z",
   "live_threads": {
-    "specialist_rankings_id": null,
-    "active_media_status_id": null
+    "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
+    "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
   },
   "activity_events": {},
-  "last_archive_hash": null
+  "last_archive_hash": "{\"ranked\":[],\"mediaStatuses\":[{\"id\":\"website\",\"platform\":\"web\",\"url\":\"https://metarang.com\",\"enabled\":true,\"status\":\"ONLINE (200)\",\"checked_at\":\"2026-12-08T07:04:20.287Z\"},{\"id\":\"youtube\",\"platform\":\"youtube\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:04:20.287Z\"},{\"id\":\"telegram\",\"platform\":\"telegram\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:04:20.287Z\"},{\"id\":\"linkedin\",\"platform\":\"linkedin\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:04:20.287Z\"},{\"id\":\"instagram\",\"platform\":\"instagram\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:04:20.287Z\"},{\"id\":\"x_twitter\",\"platform\":\"x\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:04:20.287Z\"}]}"
 }
