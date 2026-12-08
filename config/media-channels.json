@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "sync_interval_minutes": 30,
+  "external_api_base": "https://api.metarang.com",
+  "channels": [
+    {
+      "id": "website",
+      "platform": "web",
+      "url": "https://metarang.com",
+      "enabled": true
+    },
+    {
+      "id": "youtube",
+      "platform": "youtube",
+      "handle": "",
+      "enabled": true
+    },
+    {
+      "id": "telegram",
+      "platform": "telegram",
+      "handle": "",
+      "enabled": true
+    },
+    {
+      "id": "linkedin",
+      "platform": "linkedin",
+      "handle": "",
+      "enabled": true
+    },
+    {
+      "id": "instagram",
+      "platform": "instagram",
+      "handle": "",
+      "enabled": true
+    },
+    {
+      "id": "x_twitter",
+      "platform": "x",
+      "handle": "",
+      "enabled": true
+    }
+  ]
+}
