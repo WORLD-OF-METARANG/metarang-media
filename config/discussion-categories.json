@@ -1,15 +1,19 @@
 {
   "repository_id": "R_kgDOWLHJMA",
   "categories": {
-    "articles": "DIC_kwDOWLHJMM4DM8nf",
-    "challenges": "DIC_kwDOWLHJMM4DM8ng",
-    "tasks": "DIC_kwDOWLHJMM4DM8ni",
-    "features": "DIC_kwDOWLHJMM4DM8pX",
-    "bugs": "DIC_kwDOWLHJMM4DM8pY",
-    "algorithms": "DIC_kwDOWLHJMM4DM8pf",
-    "technologies": "DIC_kwDOWLHJMM4DM8pm",
-    "specialist-rankings": "DIC_kwDOWLHJMM4DM8pt",
     "active-media-status": "DIC_kwDOWLHJMM4DM8qA",
-    "ideas-publish-requests": "DIC_kwDOWLHJMM4DM8qH"
+    "algorithms": "DIC_kwDOWLHJMM4DM8pf",
+    "articles": "DIC_kwDOWLHJMM4DM8nf",
+    "bugs": "DIC_kwDOWLHJMM4DM8pY",
+    "challenges": "DIC_kwDOWLHJMM4DM8ng",
+    "executive-docs": "DIC_kwDOWLHJMM4DM-QO",
+    "features": "DIC_kwDOWLHJMM4DM8pX",
+    "ideas-publish-requests": "DIC_kwDOWLHJMM4DM8qH",
+    "news": "DIC_kwDOWLHJMM4DM-Ph",
+    "service-announcements": "DIC_kwDOWLHJMM4DM-QH",
+    "specialist-rankings": "DIC_kwDOWLHJMM4DM8pt",
+    "tasks": "DIC_kwDOWLHJMM4DM8ni",
+    "technologies": "DIC_kwDOWLHJMM4DM8pm",
+    "tutorials-guides": "DIC_kwDOWLHJMM4DM-Pu"
   }
 }
