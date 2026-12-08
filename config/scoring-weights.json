@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "description": "Comprehensive activity scoring weights for WORLD OF METARANG Live Credit Profiles",
+  "weights": {
+    "pr_merged": 25,
+    "release_published": 30,
+    "bug_reported_verified": 15,
+    "feature_proposed_approved": 20,
+    "issue_comment_constructive": 3,
+    "discussion_created": 10,
+    "discussion_comment": 4,
+    "article_or_algorithm_published": 35,
+    "repo_star": 2
+  }
+}
