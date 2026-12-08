@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T07:30:14.128Z",
+  "updated_at": "2026-12-08T08:00:14.034Z",
   "live_threads": {
     "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
     "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
   },
   "activity_events": {},
-  "last_archive_hash": "{\"ranked\":[],\"mediaStatuses\":[{\"id\":\"website\",\"platform\":\"web\",\"url\":\"https://metarang.com\",\"enabled\":true,\"status\":\"ONLINE (200)\",\"checked_at\":\"2026-12-08T07:30:14.128Z\"},{\"id\":\"youtube\",\"platform\":\"youtube\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:30:14.128Z\"},{\"id\":\"telegram\",\"platform\":\"telegram\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:30:14.128Z\"},{\"id\":\"linkedin\",\"platform\":\"linkedin\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:30:14.128Z\"},{\"id\":\"instagram\",\"platform\":\"instagram\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:30:14.128Z\"},{\"id\":\"x_twitter\",\"platform\":\"x\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T07:30:14.128Z\"}]}"
+  "last_archive_hash": "{\"ranked\":[],\"mediaStatuses\":[{\"id\":\"website\",\"platform\":\"web\",\"url\":\"https://metarang.com\",\"enabled\":true,\"status\":\"ONLINE (200)\",\"checked_at\":\"2026-12-08T08:00:14.034Z\"},{\"id\":\"youtube\",\"platform\":\"youtube\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T08:00:14.034Z\"},{\"id\":\"telegram\",\"platform\":\"telegram\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T08:00:14.034Z\"},{\"id\":\"linkedin\",\"platform\":\"linkedin\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T08:00:14.034Z\"},{\"id\":\"instagram\",\"platform\":\"instagram\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T08:00:14.034Z\"},{\"id\":\"x_twitter\",\"platform\":\"x\",\"handle\":\"\",\"enabled\":true,\"status\":\"CONFIGURED\",\"checked_at\":\"2026-12-08T08:00:14.034Z\"}]}"
 }
