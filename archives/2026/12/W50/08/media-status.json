@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-08T07:04:20.287Z",
+  "channels": [
+    {
+      "id": "website",
+      "platform": "web",
+      "url": "https://metarang.com",
+      "enabled": true,
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-08T07:04:20.287Z"
+    },
+    {
+      "id": "youtube",
+      "platform": "youtube",
+      "handle": "",
+      "enabled": true,
+      "status": "CONFIGURED",
+      "checked_at": "2026-12-08T07:04:20.287Z"
+    },
+    {
+      "id": "telegram",
+      "platform": "telegram",
+      "handle": "",
+      "enabled": true,
+      "status": "CONFIGURED",
+      "checked_at": "2026-12-08T07:04:20.287Z"
+    },
+    {
+      "id": "linkedin",
+      "platform": "linkedin",
+      "handle": "",
+      "enabled": true,
+      "status": "CONFIGURED",
+      "checked_at": "2026-12-08T07:04:20.287Z"
+    },
+    {
+      "id": "instagram",
+      "platform": "instagram",
+      "handle": "",
+      "enabled": true,
+      "status": "CONFIGURED",
+      "checked_at": "2026-12-08T07:04:20.287Z"
+    },
+    {
+      "id": "x_twitter",
+      "platform": "x",
+      "handle": "",
+      "enabled": true,
+      "status": "CONFIGURED",
+      "checked_at": "2026-12-08T07:04:20.287Z"
+    }
+  ]
+}
