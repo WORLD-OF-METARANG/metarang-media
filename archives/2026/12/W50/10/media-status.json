@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:30:14.119Z",
+  "timestamp": "2026-12-10T05:00:14.014Z",
   "channels": [
     {
       "id": "website",
@@ -7,7 +7,7 @@
       "url": "https://metarang.com",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-10T04:30:14.119Z"
+      "checked_at": "2026-12-10T05:00:14.014Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-10T04:30:14.119Z"
+      "checked_at": "2026-12-10T05:00:14.014Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "DEGRADED (999)",
-      "checked_at": "2026-12-10T04:30:14.119Z"
+      "checked_at": "2026-12-10T05:00:14.014Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-10T04:30:14.119Z"
+      "checked_at": "2026-12-10T05:00:14.014Z"
     },
     {
       "id": "medium",
@@ -43,7 +43,7 @@
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
       "status": "DEGRADED (403)",
-      "checked_at": "2026-12-10T04:30:14.119Z"
+      "checked_at": "2026-12-10T05:00:14.014Z"
     },
     {
       "id": "substack",
@@ -52,7 +52,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-10T04:30:14.119Z"
+      "checked_at": "2026-12-10T05:00:14.014Z"
     }
   ]
 }
