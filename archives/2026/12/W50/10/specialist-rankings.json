@@ -1,5 +1,12 @@
 {
-  "timestamp": "2026-12-10T19:00:14.016Z",
-  "total_specialists": 0,
-  "rankings": []
+  "timestamp": "2026-12-10T19:30:14.726Z",
+  "total_specialists": 1,
+  "rankings": [
+    {
+      "github": "parsabr80",
+      "citizen_id": "—",
+      "score": 2,
+      "last_activity": "repo_star on shop-3d-web (2026-12-10T19:11:45.125Z)"
+    }
+  ]
 }
