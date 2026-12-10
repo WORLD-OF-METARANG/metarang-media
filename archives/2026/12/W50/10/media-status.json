@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-10T09:30:14.031Z",
+  "timestamp": "2026-12-10T10:00:14.140Z",
   "channels": [
     {
       "id": "website",
       "platform": "web",
       "url": "https://metarang.com",
       "enabled": true,
-      "status": "DEGRADED (522)",
-      "checked_at": "2026-12-10T09:30:14.031Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-10T10:00:14.140Z"
     },
     {
       "id": "instagram",
@@ -15,8 +15,8 @@
       "handle": "@metaverse_rang",
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
-      "status": "ONLINE (200)",
-      "checked_at": "2026-12-10T09:30:14.031Z"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-10T10:00:14.140Z"
     },
     {
       "id": "linkedin",
@@ -24,8 +24,8 @@
       "handle": "metaverse-rang",
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
-      "status": "DEGRADED (429)",
-      "checked_at": "2026-12-10T09:30:14.031Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-10T10:00:14.140Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-10T09:30:14.031Z"
+      "checked_at": "2026-12-10T10:00:14.140Z"
     },
     {
       "id": "medium",
@@ -42,9 +42,8 @@
       "handle": "@metarang.iran",
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
-      "status": "ONLINE (RSS 200)",
-      "checked_at": "2026-12-10T09:30:14.031Z",
-      "latest_post": "Citizen MiniMap Settings Storage and Retrieval Architecture: Connecting Unity to Node.js Using JSON"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-10T10:00:14.140Z"
     },
     {
       "id": "substack",
@@ -52,8 +51,8 @@
       "handle": "metarangiran",
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
-      "status": "ONLINE (200)",
-      "checked_at": "2026-12-10T09:30:14.031Z"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-10T10:00:14.140Z"
     }
   ]
 }
