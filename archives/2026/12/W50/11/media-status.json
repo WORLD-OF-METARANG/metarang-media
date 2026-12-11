@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T07:00:14.332Z",
+  "timestamp": "2026-12-11T07:30:14.022Z",
   "channels": [
     {
       "id": "website",
@@ -7,7 +7,7 @@
       "url": "https://metarang.com",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-11T07:00:14.332Z"
+      "checked_at": "2026-12-11T07:30:14.022Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-11T07:00:14.332Z"
+      "checked_at": "2026-12-11T07:30:14.022Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-11T07:00:14.332Z"
+      "checked_at": "2026-12-11T07:30:14.022Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-11T07:00:14.332Z"
+      "checked_at": "2026-12-11T07:30:14.022Z"
     },
     {
       "id": "medium",
@@ -42,8 +42,9 @@
       "handle": "@metarang.iran",
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
-      "status": "DEGRADED (429)",
-      "checked_at": "2026-12-11T07:00:14.332Z"
+      "status": "ONLINE (RSS 200)",
+      "checked_at": "2026-12-11T07:30:14.022Z",
+      "latest_post": "Citizen MiniMap Settings Storage and Retrieval Architecture: Connecting Unity to Node.js Using JSON"
     },
     {
       "id": "substack",
@@ -52,7 +53,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-11T07:00:14.332Z"
+      "checked_at": "2026-12-11T07:30:14.022Z"
     }
   ]
 }
