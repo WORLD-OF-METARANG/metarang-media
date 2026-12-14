@@ -1,7 +1,13 @@
 {
-  "timestamp": "2026-12-14T07:00:14.134Z",
-  "total_specialists": 3,
+  "timestamp": "2026-12-14T07:30:14.049Z",
+  "total_specialists": 4,
   "rankings": [
+    {
+      "github": "hosseinqadiri",
+      "citizen_id": "—",
+      "score": 15,
+      "last_activity": "bug_reported_verified on core-algorithms (2026-12-14T07:18:15.339Z)"
+    },
     {
       "github": "parsabr80",
       "citizen_id": "—",
