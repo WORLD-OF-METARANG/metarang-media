@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-14T19:30:14.163Z",
+  "timestamp": "2026-12-14T20:30:14.199Z",
   "total_specialists": 5,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
-      "score": 14333,
-      "last_activity": "repo_star on shared-sdk (2026-12-14T14:53:22.614Z)"
+      "score": 14348,
+      "last_activity": "bug_reported_verified on metarang-media (2026-12-14T20:20:42.058Z)"
     },
     {
       "github": "alizadeh1999",
