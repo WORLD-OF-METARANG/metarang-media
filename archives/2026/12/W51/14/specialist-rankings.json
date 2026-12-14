@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-14T00:30:14.068Z",
-  "total_specialists": 2,
+  "timestamp": "2026-12-14T01:00:14.065Z",
+  "total_specialists": 3,
   "rankings": [
     {
       "github": "parsabr80",
@@ -13,6 +13,12 @@
       "citizen_id": "—",
       "score": 2,
       "last_activity": "repo_star on app-reactjs (2026-12-13T10:23:58.578Z)"
+    },
+    {
+      "github": "ParsaAbolhasani",
+      "citizen_id": "—",
+      "score": 2,
+      "last_activity": "repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)"
     }
   ]
 }
