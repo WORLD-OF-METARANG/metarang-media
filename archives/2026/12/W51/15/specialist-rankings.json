@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-15T00:00:14.127Z",
+  "total_specialists": 5,
+  "rankings": [
+    {
+      "github": "hosseinqadiri",
+      "citizen_id": "HM-2000001",
+      "score": 14348,
+      "last_activity": "bug_reported_verified on metarang-media (2026-12-14T20:20:42.058Z)"
+    },
+    {
+      "github": "alizadeh1999",
+      "citizen_id": "—",
+      "score": 15,
+      "last_activity": "bug_reported_verified on web-nextjs (2026-12-14T09:44:54.458Z)"
+    },
+    {
+      "github": "parsabr80",
+      "citizen_id": "—",
+      "score": 2,
+      "last_activity": "repo_star on shop-3d-web (2026-12-10T19:11:45.125Z)"
+    },
+    {
+      "github": "merhran-voxel",
+      "citizen_id": "—",
+      "score": 2,
+      "last_activity": "repo_star on app-reactjs (2026-12-13T10:23:58.578Z)"
+    },
+    {
+      "github": "ParsaAbolhasani",
+      "citizen_id": "—",
+      "score": 2,
+      "last_activity": "repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)"
+    }
+  ]
+}
