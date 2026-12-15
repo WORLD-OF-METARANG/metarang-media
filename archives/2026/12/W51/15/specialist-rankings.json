@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15T08:00:14.143Z",
-  "total_specialists": 5,
+  "timestamp": "2026-12-15T08:30:14.064Z",
+  "total_specialists": 6,
   "rankings": [
     {
       "github": "hosseinqadiri",
@@ -31,6 +31,12 @@
       "citizen_id": "—",
       "score": 2,
       "last_activity": "repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)"
+    },
+    {
+      "github": "tanin-enbesati",
+      "citizen_id": "—",
+      "score": 2,
+      "last_activity": "repo_star on shop-3d-web (2026-12-15T08:06:53.077Z)"
     }
   ]
 }
