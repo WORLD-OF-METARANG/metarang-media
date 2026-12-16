@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:00:14.080Z",
+  "updated_at": "2026-12-16T13:12:35.794Z",
   "live_threads": {
     "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
     "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
@@ -35,11 +35,11 @@
       "last_activity": "bug_reported_verified on metarang-media (2026-12-14T20:20:42.058Z)"
     },
     "alizadeh1999": {
-      "total": 15,
+      "total": 30,
       "breakdown": {
-        "bug_reported_verified": 1
+        "bug_reported_verified": 2
       },
-      "last_activity": "bug_reported_verified on web-nextjs (2026-12-14T09:44:54.458Z)"
+      "last_activity": "bug_reported_verified on shop-3d-web (2026-12-16T13:12:35.794Z)"
     },
     "tanin-enbesati": {
       "total": 2,
