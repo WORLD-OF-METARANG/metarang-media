@@ -1,12 +1,24 @@
 {
-  "timestamp": "2026-12-17T11:00:14.066Z",
-  "total_specialists": 6,
+  "timestamp": "2026-12-17T11:30:14.061Z",
+  "total_specialists": 8,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
       "score": 25465.5,
       "last_activity": "bug_reported_verified on metarang-media (2026-12-14T20:20:42.058Z)"
+    },
+    {
+      "github": "theAwmin",
+      "citizen_id": "HM-2000007",
+      "score": 1550,
+      "last_activity": "2026-12-05T07:35:22Z"
+    },
+    {
+      "github": "world-of-metarang-governance-app[bot]",
+      "citizen_id": "—",
+      "score": 80,
+      "last_activity": "feature_proposed_approved on task-hub (2026-12-17T11:15:10.779Z)"
     },
     {
       "github": "alizadeh1999",
