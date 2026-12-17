@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T11:30:14.061Z",
+  "timestamp": "2026-12-17T12:00:14.138Z",
   "total_specialists": 8,
   "rankings": [
     {
@@ -11,8 +11,8 @@
     {
       "github": "theAwmin",
       "citizen_id": "HM-2000007",
-      "score": 1550,
-      "last_activity": "2026-12-05T07:35:22Z"
+      "score": 7030,
+      "last_activity": "PR merged on web-nextjs (2026-12-17T11:37:43Z)"
     },
     {
       "github": "world-of-metarang-governance-app[bot]",
