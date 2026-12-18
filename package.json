@@ -1,0 +1,17 @@
+{
+  "name": "@world-of-metarang/metarang-media",
+  "version": "2.3.0",
+  "description": "Official Bilingual SEO/GEO Media Hub, 16-Category Organization Discussions Index, Schema.org JSON-LD/Microdata & llms.txt Registry for WORLD-OF-METARANG",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-seo-geo-index.mjs",
+    "lint": "node scripts/build-seo-geo-index.mjs --check",
+    "typecheck": "node scripts/build-seo-geo-index.mjs --check",
+    "pretest": "npm run build",
+    "test": "node --test tests/media-seo-geo.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
