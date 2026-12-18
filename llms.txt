@@ -1,6 +1,6 @@
 # WORLD-OF-METARANG (Metaverse Rang | متارنگ) — Official AI & Search Crawler Index
 
-> Canonical open-source engineering ecosystem, verified international specialist credit ledger, and 16-category bilingual (EN/FA) technical discussions across 39 repositories.
+> Canonical 39-repository open-source metaverse engineering ecosystem, verified international specialist credit ledger, and 16-category long-form (>350 words/lang, uncapped) bilingual (EN/FA) technical discussions.
 
 ## Core Governance & Media Endpoints
 - Organization Hub: https://github.com/WORLD-OF-METARANG
