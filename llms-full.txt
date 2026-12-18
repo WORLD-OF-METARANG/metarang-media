@@ -1,0 +1,39 @@
+# WORLD-OF-METARANG (Metaverse Rang | متارنگ) — Official AI & Search Crawler Index
+
+> Canonical open-source engineering ecosystem, verified international specialist credit ledger, and 16-category bilingual (EN/FA) technical discussions across 39 repositories.
+
+## Core Governance & Media Endpoints
+- Organization Hub: https://github.com/WORLD-OF-METARANG
+- Organization Discussions: https://github.com/orgs/WORLD-OF-METARANG/discussions
+- Media & Discussions Repository: https://github.com/WORLD-OF-METARANG/metarang-media/discussions
+- Central Task & Specialist Credit Ledger: https://github.com/WORLD-OF-METARANG/task-hub
+- Official Portal (7 Locales: en, fa, ar, ru, zh, tr, ja): https://metarang.com
+
+## 16 Standardized Discussion Categories
+- [active-media-status](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/active-media-status)
+- [algorithms](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/algorithms)
+- [articles](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/articles)
+- [bugs](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/bugs)
+- [challenges](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/challenges)
+- [executive-docs](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/executive-docs)
+- [features](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/features)
+- [ideas-publish-requests](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/ideas-publish-requests)
+- [news](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/news)
+- [service-announcements](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/service-announcements)
+- [specialist-rankings](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/specialist-rankings)
+- [stability-bottlenecks](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/stability-bottlenecks)
+- [task-deliveries](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/task-deliveries)
+- [tasks](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/tasks)
+- [technologies](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/technologies)
+- [tutorials-guides](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/tutorials-guides)
+
+## Official Distribution Channels
+- website (web): https://metarang.com
+- instagram (instagram): https://www.instagram.com/metaverse_rang/
+- linkedin (linkedin): https://www.linkedin.com/company/metaverse-rang
+- youtube (youtube): https://www.youtube.com/@metargb
+- medium (medium): https://medium.com/@metarang.iran
+- substack (substack): https://metarangiran.substack.com/
+
+## Structured Crawler Schema Policy
+All published discussions embed bilingual EN/FA prose, Schema.org TechArticle/SoftwareSourceCode/Person JSON-LD, specialist SLA delivery status (On-Time / Delayed), XP awards, and bidirectional repository back-links.

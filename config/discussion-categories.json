@@ -1,5 +1,8 @@
 {
   "repository_id": "R_kgDOWLHJMA",
+  "organization": "WORLD-OF-METARANG",
+  "total_repositories": 39,
+  "publication_cadence_minutes": 10,
   "categories": {
     "active-media-status": "DIC_kwDOWLHJMM4DM8qA",
     "algorithms": "DIC_kwDOWLHJMM4DM8pf",
@@ -12,6 +15,8 @@
     "news": "DIC_kwDOWLHJMM4DM-Ph",
     "service-announcements": "DIC_kwDOWLHJMM4DM-QH",
     "specialist-rankings": "DIC_kwDOWLHJMM4DM8pt",
+    "stability-bottlenecks": "DIC_kwDOWLHJMM4DNw-z",
+    "task-deliveries": "DIC_kwDOWLHJMM4DNw-a",
     "tasks": "DIC_kwDOWLHJMM4DM8ni",
     "technologies": "DIC_kwDOWLHJMM4DM8pm",
     "tutorials-guides": "DIC_kwDOWLHJMM4DM-Pu"
