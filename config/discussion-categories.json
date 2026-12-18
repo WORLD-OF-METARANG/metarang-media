@@ -20,5 +20,17 @@
     "tasks": "DIC_kwDOWLHJMM4DM8ni",
     "technologies": "DIC_kwDOWLHJMM4DM8pm",
     "tutorials-guides": "DIC_kwDOWLHJMM4DM-Pu"
+  },
+  "content_engineering_policy": {
+    "min_prose_words_per_language": 351,
+    "max_prose_words_cap": null,
+    "zero_word_spam_policy": true,
+    "evidence_sources": [
+      "hub_issue_architecture_spec",
+      "pr_diff_telemetry_and_codebase_modules",
+      "docs_tasks_handoff_readme",
+      "four_gate_ci_security_and_kpi_ledger",
+      "cross_repo_topology_and_media_syndication_brief"
+    ]
   }
 }

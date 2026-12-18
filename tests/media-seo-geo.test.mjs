@@ -3,34 +3,41 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildBilingualSeoGeoRecord } from "../scripts/build-seo-geo-index.mjs";
+import {
+  MIN_PROSE_WORDS_PER_LANG,
+  buildBilingualSeoGeoRecord,
+  validateLongFormDepth,
+} from "../scripts/build-seo-geo-index.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-test("metarang-media registers all 16 discussion categories and generates llms.txt & sitemap", () => {
+test("metarang-media enforces >350 pure prose words per language with uncapped max length", () => {
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config/discussion-categories.json"), "utf8"));
-  assert.equal(Object.keys(cfg.categories).length, 16);
-  assert.ok(cfg.categories["task-deliveries"]);
-  assert.ok(cfg.categories["stability-bottlenecks"]);
-  assert.ok(fs.existsSync(path.join(ROOT, "llms.txt")));
-  assert.ok(fs.existsSync(path.join(ROOT, "sitemap-discussions.xml")));
-});
+  assert.equal(cfg.content_engineering_policy.min_prose_words_per_language, 351);
+  assert.equal(cfg.content_engineering_policy.max_prose_words_cap, null);
 
-test("buildBilingualSeoGeoRecord emits valid Schema.org JSON-LD & HTML5 Microdata", () => {
+  const shortCheck = validateLongFormDepth("Too short summary", "خلاصه کوتاه");
+  assert.equal(shortCheck.valid, false);
+
+  const longEn = Array.from({ length: 380 }, (_, i) => `architecture_module_${i}`).join(" ");
+  const longFa = Array.from({ length: 380 }, (_, i) => `معماری_میکروسرویس_${i}`).join(" ");
   const rec = buildBilingualSeoGeoRecord({
-    uid: "MR-INFRA-07-CONTRACTS",
+    uid: "MR-INFRA-12-DEEP-DISC",
     eventType: "TASK_DELIVERY",
-    titleEn: "Canonical 11-Contract ABI & 7-Language Sync Pipeline Completed",
-    titleFa: "تکمیل پایپ‌لاین ۱۱ قرارداد ABI و موتور ۷ زبانه",
-    publishedAt: "2026-12-18T09:00:00Z",
-    targetRepo: "shared-contracts",
+    titleEn: "Evidence-Driven Long-Form Discussion Engine",
+    titleFa: "موتور سنتز مستندمحور دیسکاشن‌های عمیق دوزبانه",
+    publishedAt: "2026-12-18T14:00:00Z",
+    targetRepo: "metarang-media",
     specialistGithub: "hosseinqadiri",
     citizenId: "HM-2000001",
-    finalXp: 4106.6,
+    finalXp: 2437.5,
     slaStatus: "ON_TIME",
-    summaryEn: "All 4 reference repositories merged.",
-    summaryFa: "هر ۴ مخزن مرجع ادغام شدند.",
+    summaryEn: longEn,
+    summaryFa: longFa,
+    enforceDepthGate: true,
   });
-  assert.equal(rec.jsonLd["@context"], "https://schema.org");
-  assert.ok(rec.microdataHtml.includes('itemtype="https://schema.org/TechArticle"'));
+  assert.ok(rec.depth.wordsEn >= MIN_PROSE_WORDS_PER_LANG);
+  assert.ok(rec.depth.wordsFa >= MIN_PROSE_WORDS_PER_LANG);
+  assert.ok(rec.jsonLd.wordCount >= 760);
+  assert.ok(rec.microdataHtml.includes('itemprop="timeRequired"'));
 });

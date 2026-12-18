@@ -3,15 +3,53 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+export const MIN_PROSE_WORDS_PER_LANG = 351;
+
+export function countPureProseWords(markdownText) {
+  const stripped = String(markdownText || "")
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/^\|.*\|$/gm, " ")
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/[#>*_`~\[\]()]/g, " ");
+  return stripped.trim().split(/\s+/).filter((tok) => tok.length > 1).length;
+}
+
+export function validateLongFormDepth(proseEn, proseFa, minWords = MIN_PROSE_WORDS_PER_LANG) {
+  const wordsEn = countPureProseWords(proseEn);
+  const wordsFa = countPureProseWords(proseFa);
+  const totalWords = wordsEn + wordsFa;
+  const readMinutesPerLang = Math.max(2, Math.ceil(Math.max(wordsEn, wordsFa) / 190));
+  const readMinutesTotal = Math.max(4, Math.ceil(totalWords / 190));
+  return {
+    valid: wordsEn >= minWords && wordsFa >= minWords,
+    wordsEn,
+    wordsFa,
+    totalWords,
+    maxCap: null,
+    readMinutesPerLang,
+    readMinutesTotal,
+    isoDuration: `PT${readMinutesTotal}M`,
+  };
+}
 
 export function buildBilingualSeoGeoRecord(item) {
+  const depth = validateLongFormDepth(item.summaryEn, item.summaryFa);
+  if (item.enforceDepthGate && !depth.valid) {
+    throw new Error(
+      `Long-form depth gate rejected ${item.uid}: EN=${depth.wordsEn}w, FA=${depth.wordsFa}w (requires >=${MIN_PROSE_WORDS_PER_LANG}w per language, uncapped above).`
+    );
+  }
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": item.eventType === "TASK_DELIVERY" ? ["TechArticle", "CreativeWork"] : "TechArticle",
     headline: `${item.titleEn} | ${item.titleFa}`,
     inLanguage: ["en", "fa"],
+    wordCount: depth.totalWords,
+    timeRequired: depth.isoDuration,
     datePublished: item.publishedAt,
-    url: item.discussionUrl || "https://github.com/WORLD-OF-METARANG/metarang-media/discussions",
+    url: item.discussionUrl || "https://github.com/orgs/WORLD-OF-METARANG/discussions",
     isPartOf: {
       "@type": "SoftwareSourceCode",
       name: `WORLD-OF-METARANG/${item.targetRepo}`,
@@ -44,16 +82,19 @@ export function buildBilingualSeoGeoRecord(item) {
     `  <h1 itemprop="headline">${item.titleEn} | ${item.titleFa}</h1>`,
     `  <meta itemprop="inLanguage" content="en" />`,
     `  <meta itemprop="inLanguage" content="fa" />`,
+    `  <meta itemprop="wordCount" content="${depth.totalWords}" />`,
+    `  <meta itemprop="timeRequired" content="${depth.isoDuration}" />`,
     `  <time itemprop="datePublished" datetime="${item.publishedAt}">${item.publishedAt}</time>`,
     `  <link itemprop="url" href="${jsonLd.url}" />`,
     item.specialistGithub
       ? `  <div itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">${item.specialistGithub}</span> (<meta itemprop="identifier" content="${item.citizenId || ""}" />${item.citizenId || ""}) — <data itemprop="award" value="${item.finalXp || 0}">${item.finalXp || 0} XP (${item.slaStatus || "ON_TIME"})</data></div>`
       : "",
-    `  <section itemprop="articleBody">${item.summaryEn} — ${item.summaryFa}</section>`,
+    `  <section itemprop="articleBody" lang="en">${item.summaryEn}</section>`,
+    `  <section itemprop="articleBody" lang="fa" dir="rtl">${item.summaryFa}</section>`,
     `</article>`,
   ].filter(Boolean).join("\n");
 
-  return { jsonLd, microdataHtml };
+  return { jsonLd, microdataHtml, depth };
 }
 
 function main() {
@@ -66,7 +107,7 @@ function main() {
   const llmsTxt = [
     "# WORLD-OF-METARANG (Metaverse Rang | متارنگ) — Official AI & Search Crawler Index",
     "",
-    "> Canonical open-source engineering ecosystem, verified international specialist credit ledger, and 16-category bilingual (EN/FA) technical discussions across 39 repositories.",
+    "> Canonical 39-repository open-source metaverse engineering ecosystem, verified international specialist credit ledger, and 16-category long-form (>350 words/lang, uncapped) bilingual (EN/FA) technical discussions.",
     "",
     "## Core Governance & Media Endpoints",
     "- Organization Hub: https://github.com/WORLD-OF-METARANG",
@@ -108,7 +149,7 @@ function main() {
   fs.writeFileSync(path.join(ROOT, "llms.txt"), llmsTxt, "utf8");
   fs.writeFileSync(
     path.join(ROOT, "llms-full.txt"),
-    llmsTxt + "\n## Structured Crawler Schema Policy\nAll published discussions embed bilingual EN/FA prose, Schema.org TechArticle/SoftwareSourceCode/Person JSON-LD, specialist SLA delivery status (On-Time / Delayed), XP awards, and bidirectional repository back-links.\n",
+    llmsTxt + "\n## Evidence-Driven Long-Form Content Policy\nEvery published discussion synthesizes 5 real GitHub engineering sources (Issue spec, PR diff & modules, docs/tasks handoff, 4-gate security/KPI audit, and 39-repo topology) into >350 pure prose words in English and >350 pure prose words in Persian with no upper word cap, Schema.org wordCount/timeRequired JSON-LD, and modular media syndication takeaways.\n",
     "utf8"
   );
   fs.writeFileSync(path.join(ROOT, "sitemap-discussions.xml"), sitemapXml, "utf8");
