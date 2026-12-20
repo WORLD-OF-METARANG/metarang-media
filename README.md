@@ -1,28 +1,22 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | da860af7d8ab -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / metarang-media" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/metarang-media" />
   <meta itemprop="programmingLanguage" content="JavaScript (Node.js 22 ESM), JSON, XML, Markdown" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
   <meta itemprop="license" content="https://www.gnu.org/licenses/agpl-3.0.en.html" />
+</div>
+
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+
+**Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.ja.md)
+
+> **Architectural Role (`ai-agents-mcp` · `REPO-011`):** Tier-2-Core-Domain `AI-Governance-Specs` repository in the 40-repository `WORLD-OF-METARANG` open-source metaverse mesh.
+<!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `metarang-media` (`REPO-011`)
-
-[![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg)](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/catalog/ai-mcp-graph/metarang-media/FORENSIC_DOSSIER.md)
-[![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg)](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/catalog/ai-mcp-graph/metarang-media/technical-analysis.json)
-[![Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)](https://github.com/WORLD-OF-METARANG/audit-engine)
-
-**Languages (7-Locale Parity):**
-[**English (`en-US`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/README.md) ·
-[**فارسی (`fa-IR`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.fa.md) ·
-[**العربية (`ar-SA`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.ar.md) ·
-[**Русский (`ru-RU`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.ru.md) ·
-[**简体中文 (`zh-CN`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.zh.md) ·
-[**Türkçe (`tr-TR`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.tr.md) ·
-[**日本語 (`ja-JP`)**](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/docs/i18n/README.ja.md)
-
-<!-- METARANG-7LANG-HEADER-END -->
 
 > **Official Bilingual SEO/GEO Knowledge Hub, AI-Crawler Index (`llms.txt`, `llms-full.txt`, `sitemap-discussions.xml`), 16-Category GitHub Discussions Registry, Tree-Structured Analytics Archive, and Governance Vault #5 (`geo-dossiers/`) for the 40-repository WORLD-OF-METARANG metaverse (`100M+` concurrent ecosystem target).**
 
@@ -283,5 +277,3 @@ Every modification requires an approved [`WORLD-OF-METARANG/task-hub`](https://g
 | **3** | [`WORLD-OF-METARANG/repo-topology`](https://github.com/WORLD-OF-METARANG/repo-topology) | [`metarang-media.GEMINI.md`](https://github.com/WORLD-OF-METARANG/repo-topology/blob/main/topology/agents-guides/metarang-media.GEMINI.md) · local [`GEMINI.md`](./GEMINI.md) |
 | **4** | [`WORLD-OF-METARANG/executive-specs`](https://github.com/WORLD-OF-METARANG/executive-specs) | [`metarang-media-charter.md`](https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/architecture/dossiers/ai-mcp-graph/metarang-media-charter.md) |
 | **5** | [`WORLD-OF-METARANG/metarang-media`](https://github.com/WORLD-OF-METARANG/metarang-media) | [`geo-dossiers/metarang-media.md`](https://github.com/WORLD-OF-METARANG/metarang-media/blob/feat/mr-readme-00-intel-mesh/geo-dossiers/metarang-media.md) · [`llms.txt`](./llms.txt) · [`llms-full.txt`](./llms-full.txt) |
-
-</div>
