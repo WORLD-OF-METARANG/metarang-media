@@ -1,4 +1,5 @@
 <!-- METARANG-7LANG-HEADER-START -->
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | da860af7d8ab -->
 <div dir="ltr" lang="ru-RU" itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / metarang-media" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/metarang-media" />
