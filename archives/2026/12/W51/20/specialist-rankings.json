@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-20T20:30:37.590Z",
+  "timestamp": "2026-12-20T21:00:34.791Z",
   "total_specialists": 8,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
-      "score": 165725,
+      "score": 222639,
       "last_activity": "repo_star on shared-contracts (2026-12-20T07:29:09.775Z)"
     },
     {
