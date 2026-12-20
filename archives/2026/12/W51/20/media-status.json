@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T00:30:32.985Z",
+  "timestamp": "2026-12-20T01:00:33.540Z",
   "channels": [
     {
       "id": "website",
       "platform": "web",
       "url": "https://metarang.com",
       "enabled": true,
-      "status": "DEGRADED (522)",
-      "checked_at": "2026-12-20T00:30:32.985Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-20T01:00:33.540Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-20T00:30:32.985Z"
+      "checked_at": "2026-12-20T01:00:33.540Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-20T00:30:32.985Z"
+      "checked_at": "2026-12-20T01:00:33.540Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-20T00:30:32.985Z"
+      "checked_at": "2026-12-20T01:00:33.540Z"
     },
     {
       "id": "medium",
@@ -42,9 +42,8 @@
       "handle": "@metarang.iran",
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
-      "status": "ONLINE (RSS 200)",
-      "checked_at": "2026-12-20T00:30:32.985Z",
-      "latest_post": "Family Hierarchy in Metarang: The Architecture of Parental Supervision and Children’s Safe Presence…"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-20T01:00:33.540Z"
     },
     {
       "id": "substack",
@@ -53,7 +52,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-20T00:30:32.985Z"
+      "checked_at": "2026-12-20T01:00:33.540Z"
     }
   ]
 }
