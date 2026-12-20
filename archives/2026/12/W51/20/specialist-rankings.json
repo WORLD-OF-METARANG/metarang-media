@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-20T05:30:33.748Z",
+  "timestamp": "2026-12-20T07:30:33.060Z",
   "total_specialists": 8,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
-      "score": 81408,
-      "last_activity": "repo_star on github-bale-router (2026-12-19T21:18:27.500Z)"
+      "score": 81414,
+      "last_activity": "repo_star on shared-contracts (2026-12-20T07:29:09.775Z)"
     },
     {
       "github": "theAwmin",
