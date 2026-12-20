@@ -1,4 +1,4 @@
-# MR-README-00-INTEL-MESH — GEO & AI Search Knowledge Vault (`30/40` Repositories · Stages 0–6)
+# MR-README-00-INTEL-MESH — GEO & AI Search Knowledge Vault (`33/40` Repositories · Stages 0–6)
 
 ## English Architecture & Handoff Summary
 
@@ -10,7 +10,7 @@
 
 ### Verified Deliverables in PR #109 (`feat/mr-readme-00-intel-mesh`)
 1. **Organization-Wide AI Crawler Index (`llms.txt`):** Preserved and synchronized 40-repository `llms.txt` index grounded in `audit-engine/catalog/index-40-repos.json`.
-2. **Staged GEO & Schema.org Knowledge Dossiers (`30/40` repositories under `geo-dossiers/<slug>.md`):**
+2. **Staged GEO & Schema.org Knowledge Dossiers (`33/40` repositories under `geo-dossiers/<slug>.md`):**
    - `stage0-pilot` (1): `shared-sdk.md`
    - `stage1-devops` (5): `audit-engine.md`, `ci-actions.md`, `github-bale-router.md`, `security-http3-api.md`, `.github.md`
    - `stage2-arch` (5): `task-hub.md`, `repo-topology.md`, `core-algorithms.md`, `shared-contracts.md`, `executive-specs.md`
@@ -40,9 +40,12 @@ npm test
 
 ### اقلام تحویلی راستی‌آزمایی‌شده در PR #109
 1. شاخص رسمی خزنده‌های هوش مصنوعی برای ۴۰ مخزن در `llms.txt` حفظ و تایید شده است.
-2. بایگانی مرحله‌ای **۳۰ پرونده دانش GEO و میکرودیتای Schema.org (`30/40`)** در `geo-dossiers/*.md` شامل مراحل صفر تا ۶ (`stage6-backend`: `sso-core`، `core-microservices`، `shop-3d-api` و `faqhub-api`).
+2. بایگانی مرحله‌ای **۳۳ پرونده دانش GEO و میکرودیتای Schema.org (`33/40`)** در `geo-dossiers/*.md` شامل مراحل صفر تا ۶ (`stage6-backend`: `sso-core`، `core-microservices`، `shop-3d-api` و `faqhub-api`).
 
 </div>
 
-### Stage `stage7a-spatial` Append (`30/40`)
+### Stage `stage7a-spatial` Append (`33/40`)
 - Preserved `llms.txt` and added `geo-dossiers/{world-3d-client,world-3d-server,assets-3d-models}.md` with `Schema.org/SoftwareSourceCode` microdata.
+
+### Stage `stage7b-gis` Append (`33/40`)
+- Preserved `llms.txt` and added `geo-dossiers/{map-web,map-api,geo-maps}.md` with `Schema.org/SoftwareSourceCode` microdata.
