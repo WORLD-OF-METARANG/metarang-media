@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:30:33.748Z",
+  "updated_at": "2026-12-20T07:28:07.229Z",
   "live_threads": {
     "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
     "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
@@ -27,13 +27,13 @@
       "last_activity": "repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)"
     },
     "hosseinqadiri": {
-      "total": 138,
+      "total": 140,
       "breakdown": {
         "bug_reported_verified": 2,
-        "repo_star": 9,
+        "repo_star": 10,
         "discussion_created": 9
       },
-      "last_activity": "repo_star on github-bale-router (2026-12-19T21:18:27.500Z)"
+      "last_activity": "repo_star on repo-topology (2026-12-20T07:28:07.229Z)"
     },
     "alizadeh1999": {
       "total": 30,
