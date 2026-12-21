@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-21T06:30:32.996Z",
+  "timestamp": "2026-12-21T08:00:36.763Z",
   "total_specialists": 8,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
-      "score": 237001,
+      "score": 239478.5,
       "last_activity": "bug_reported_verified on task-hub (2026-12-21T05:42:57.302Z)"
     },
     {
