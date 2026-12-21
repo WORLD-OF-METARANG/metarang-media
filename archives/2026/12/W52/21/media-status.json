@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T17:00:33.803Z",
+  "timestamp": "2026-12-21T17:30:33.620Z",
   "channels": [
     {
       "id": "website",
@@ -7,7 +7,7 @@
       "url": "https://metarang.com",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-21T17:00:33.803Z"
+      "checked_at": "2026-12-21T17:30:33.620Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-21T17:00:33.803Z"
+      "checked_at": "2026-12-21T17:30:33.620Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-21T17:00:33.803Z"
+      "checked_at": "2026-12-21T17:30:33.620Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-21T17:00:33.803Z"
+      "checked_at": "2026-12-21T17:30:33.620Z"
     },
     {
       "id": "medium",
@@ -42,8 +42,9 @@
       "handle": "@metarang.iran",
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
-      "status": "DEGRADED (429)",
-      "checked_at": "2026-12-21T17:00:33.803Z"
+      "status": "ONLINE (RSS 200)",
+      "checked_at": "2026-12-21T17:30:33.620Z",
+      "latest_post": "When Families Enter the Metaverse: Why Is a “Family Dynasty” a Necessity?"
     },
     {
       "id": "substack",
@@ -51,8 +52,8 @@
       "handle": "metarangiran",
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
-      "status": "ONLINE (200)",
-      "checked_at": "2026-12-21T17:00:33.803Z"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-21T17:30:33.620Z"
     }
   ]
 }
