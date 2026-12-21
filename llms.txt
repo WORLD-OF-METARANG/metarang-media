@@ -1,60 +1,36 @@
-# WORLD-OF-METARANG (Metaverse Rang / Metarang) — Official 40-Repository Open-Source Ecosystem
-> International parallel-world and metaverse platform across Golang microservices, Next.js 16 / React 19 portals, Unity 6 spatial clients, Arbitrum One smart contracts, and Cloudflare Edge AI/MCP governance.
+# WORLD-OF-METARANG (Metaverse Rang | متارنگ) — Official AI & Search Crawler Index
 
-## 40 Active Repositories by Science Branch
+> Canonical 41-repository open-source metaverse engineering ecosystem, verified international specialist credit ledger, and 16-category long-form (>350 words/lang, uncapped) bilingual (EN/FA) technical discussions.
 
-### 3d-spatial-unity
-- [WORLD-OF-METARANG/map-web](https://github.com/WORLD-OF-METARANG/map-web): `REPO-017` | Plane: `Spatial-Unity-GIS` | Tier: `Tier-2-Core-Domain` | Stack: `.json(4), .yml(2), .md(1), .mjs(1), .js(1)` | Readiness: `83%`
-- [WORLD-OF-METARANG/map-api](https://github.com/WORLD-OF-METARANG/map-api): `REPO-026` | Plane: `Backend-Go-Laravel` | Tier: `Tier-2-Core-Domain` | Stack: `.md(5), .json(3), .yml(2), .js(1)` | Readiness: `83%`
-- [WORLD-OF-METARANG/geo-maps](https://github.com/WORLD-OF-METARANG/geo-maps): `REPO-027` | Plane: `Spatial-Unity-GIS` | Tier: `Tier-2-Core-Domain` | Stack: `.md(1), .yml(1)` | Readiness: `86%`
-- [WORLD-OF-METARANG/world-3d-client](https://github.com/WORLD-OF-METARANG/world-3d-client): `REPO-028` | Plane: `Spatial-Unity-GIS` | Tier: `Tier-1-Mission-Critical` | Stack: `.cs(935), .json(36), .md(28), .yml(1)` | Readiness: `83%`
-- [WORLD-OF-METARANG/world-3d-server](https://github.com/WORLD-OF-METARANG/world-3d-server): `REPO-029` | Plane: `Spatial-Unity-GIS` | Tier: `Tier-1-Mission-Critical` | Stack: `.js(234), .md(29), .proto(7), .yaml(3), .json(3), .yml(2), .ts(1)` | Readiness: `95%`
-- [WORLD-OF-METARANG/assets-3d-models](https://github.com/WORLD-OF-METARANG/assets-3d-models): `REPO-030` | Plane: `Spatial-Unity-GIS` | Tier: `Tier-2-Core-Domain` | Stack: `.yml(14), .py(9), .md(8), .json(3), .sh(1)` | Readiness: `91%`
+## Core Governance & Media Endpoints
+- Organization Hub: https://github.com/WORLD-OF-METARANG
+- Organization Discussions: https://github.com/orgs/WORLD-OF-METARANG/discussions
+- Media & Discussions Repository: https://github.com/WORLD-OF-METARANG/metarang-media/discussions
+- Central Task & Specialist Credit Ledger: https://github.com/WORLD-OF-METARANG/task-hub
+- Official Portal (7 Locales: en, fa, ar, ru, zh, tr, ja): https://metarang.com
 
-### ai-agents-mcp
-- [WORLD-OF-METARANG/code-graph](https://github.com/WORLD-OF-METARANG/code-graph): `REPO-009` | Plane: `Edge-Worker` | Tier: `Tier-1-Mission-Critical` | Stack: `.md(16), .go(10), .ts(8), .json(5), .yml(5)` | Readiness: `81%`
-- [WORLD-OF-METARANG/metarang-media](https://github.com/WORLD-OF-METARANG/metarang-media): `REPO-011` | Plane: `AI-Governance-Specs` | Tier: `Tier-2-Core-Domain` | Stack: `.json(28), .md(3), .mjs(2), .yml(1)` | Readiness: `86%`
-- [WORLD-OF-METARANG/ai-mcp-server](https://github.com/WORLD-OF-METARANG/ai-mcp-server): `REPO-038` | Plane: `Edge-Worker` | Tier: `Tier-1-Mission-Critical` | Stack: `.ts(10), .md(6), .json(5), .yml(2), .mjs(2), .sh(1)` | Readiness: `93%`
-- [WORLD-OF-METARANG/ai-npc-engine](https://github.com/WORLD-OF-METARANG/ai-npc-engine): `REPO-039` | Plane: `Backend-Go-Laravel` | Tier: `Tier-2-Core-Domain` | Stack: `.py(91), .js(20), .yaml(9), .md(8), .yml(4), .sh(4), .json(3)` | Readiness: `77%`
+## 16 Standardized Discussion Categories
+- [active-media-status](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/active-media-status)
+- [algorithms](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/algorithms)
+- [articles](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/articles)
+- [bugs](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/bugs)
+- [challenges](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/challenges)
+- [executive-docs](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/executive-docs)
+- [features](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/features)
+- [ideas-publish-requests](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/ideas-publish-requests)
+- [news](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/news)
+- [service-announcements](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/service-announcements)
+- [specialist-rankings](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/specialist-rankings)
+- [stability-bottlenecks](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/stability-bottlenecks)
+- [task-deliveries](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/task-deliveries)
+- [tasks](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/tasks)
+- [technologies](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/technologies)
+- [tutorials-guides](https://github.com/WORLD-OF-METARANG/metarang-media/discussions/categories/tutorials-guides)
 
-### architecture-topology
-- [WORLD-OF-METARANG/task-hub](https://github.com/WORLD-OF-METARANG/task-hub): `REPO-001` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.md(131), .yml(30), .json(22), .py(14), .js(5), .sh(1), .mjs(1)` | Readiness: `95%`
-- [WORLD-OF-METARANG/repo-topology](https://github.com/WORLD-OF-METARANG/repo-topology): `REPO-004` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.json(85), .md(45), .py(5), .yml(2)` | Readiness: `97%`
-- [WORLD-OF-METARANG/core-algorithms](https://github.com/WORLD-OF-METARANG/core-algorithms): `REPO-005` | Plane: `AI-Governance-Specs` | Tier: `Tier-1-Mission-Critical` | Stack: `.md(10), .yml(3)` | Readiness: `88%`
-- [WORLD-OF-METARANG/shared-contracts](https://github.com/WORLD-OF-METARANG/shared-contracts): `REPO-006` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.proto(23), .json(20), .md(9), .yml(2), .yaml(2), .py(2)` | Readiness: `74%`
-- [WORLD-OF-METARANG/executive-specs](https://github.com/WORLD-OF-METARANG/executive-specs): `REPO-008` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.md(5), .yml(1), .json(1)` | Readiness: `89%`
-
-### backend-distributed
-- [WORLD-OF-METARANG/core-microservices](https://github.com/WORLD-OF-METARANG/core-microservices): `REPO-019` | Plane: `Backend-Go-Laravel` | Tier: `Tier-0-Constitutional` | Stack: `.go(1027), .yaml(38), .md(27), .json(24), .yml(14), .proto(14), .sh(12)` | Readiness: `95%`
-- [WORLD-OF-METARANG/sso-core](https://github.com/WORLD-OF-METARANG/sso-core): `REPO-020` | Plane: `Backend-Go-Laravel` | Tier: `Tier-0-Constitutional` | Stack: `.go(144), .md(15), .json(3), .yaml(2), .yml(2), .js(2), .py(2)` | Readiness: `83%`
-- [WORLD-OF-METARANG/shop-3d-api](https://github.com/WORLD-OF-METARANG/shop-3d-api): `REPO-022` | Plane: `Backend-Go-Laravel` | Tier: `Tier-2-Core-Domain` | Stack: `.php(272), .md(6), .js(5), .json(4), .yml(3), .yaml(1), .sh(1)` | Readiness: `89%`
-- [WORLD-OF-METARANG/faqhub-api](https://github.com/WORLD-OF-METARANG/faqhub-api): `REPO-023` | Plane: `Backend-Go-Laravel` | Tier: `Tier-3-Experience-Edge` | Stack: `.php(225), .md(5), .sh(5), .json(4), .js(4), .yml(3)` | Readiness: `89%`
-
-### blockchain-cryptography
-- [WORLD-OF-METARANG/token-psc](https://github.com/WORLD-OF-METARANG/token-psc): `REPO-031` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-0-Constitutional` | Stack: `.md(5), .sol(5), .json(1), .yml(1)` | Readiness: `83%`
-- [WORLD-OF-METARANG/token-psd](https://github.com/WORLD-OF-METARANG/token-psd): `REPO-032` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-0-Constitutional` | Stack: `.md(3), .yml(2), .sol(1), .py(1)` | Readiness: `92%`
-- [WORLD-OF-METARANG/contracts-citizen-levels](https://github.com/WORLD-OF-METARANG/contracts-citizen-levels): `REPO-033` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-1-Mission-Critical` | Stack: `.sol(20), .js(7), .md(3), .json(2), .yml(2), .sh(1), .py(1)` | Readiness: `95%`
-- [WORLD-OF-METARANG/contracts-sovereign-assets](https://github.com/WORLD-OF-METARANG/contracts-sovereign-assets): `REPO-034` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-1-Mission-Critical` | Stack: `.sol(930), .js(500), .json(61), .md(53), .yml(40), .sh(34), .py(5)` | Readiness: `95%`
-- [WORLD-OF-METARANG/defi-uniswap-liquidity](https://github.com/WORLD-OF-METARANG/defi-uniswap-liquidity): `REPO-035` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-1-Mission-Critical` | Stack: `.js(6), .md(3), .yml(2), .sol(1), .py(1)` | Readiness: `83%`
-- [WORLD-OF-METARANG/blockchain-abi](https://github.com/WORLD-OF-METARANG/blockchain-abi): `REPO-036` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-1-Mission-Critical` | Stack: `.md(12), .json(2), .mjs(2), .yml(1)` | Readiness: `89%`
-- [WORLD-OF-METARANG/dao-governance](https://github.com/WORLD-OF-METARANG/dao-governance): `REPO-037` | Plane: `OnChain-Web3-Arbitrum` | Tier: `Tier-1-Mission-Critical` | Stack: `.md(2), .yml(2), .json(1), .ts(1)` | Readiness: `80%`
-
-### devops-cybersecurity
-- [WORLD-OF-METARANG/.github](https://github.com/WORLD-OF-METARANG/.github): `REPO-002` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.md(13), .yml(3), .py(3), .json(2)` | Readiness: `85%`
-- [WORLD-OF-METARANG/ci-actions](https://github.com/WORLD-OF-METARANG/ci-actions): `REPO-003` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.yml(26), .md(22), .py(5), .json(3), .yaml(2)` | Readiness: `81%`
-- [WORLD-OF-METARANG/github-bale-router](https://github.com/WORLD-OF-METARANG/github-bale-router): `REPO-010` | Plane: `Edge-Worker` | Tier: `Tier-1-Mission-Critical` | Stack: `.md(15), .json(5), .mjs(2), .sh(1), .js(1), .yml(1)` | Readiness: `90%`
-- [WORLD-OF-METARANG/security-http3-api](https://github.com/WORLD-OF-METARANG/security-http3-api): `REPO-025` | Plane: `Edge-Worker` | Tier: `Tier-0-Constitutional` | Stack: `.md(4), .json(3), .py(3), .yml(1)` | Readiness: `78%`
-- [WORLD-OF-METARANG/audit-engine](https://github.com/WORLD-OF-METARANG/audit-engine): `REPO-040` | Plane: `AI-Governance-Specs` | Tier: `Tier-0-Constitutional` | Stack: `.md(10), .py(9), .json(4), .yml(2)` | Readiness: `87%`
-
-### frontend-engineering
-- [WORLD-OF-METARANG/shared-sdk](https://github.com/WORLD-OF-METARANG/shared-sdk): `REPO-007` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-1-Mission-Critical` | Stack: `.ts(12), .md(10), .json(5), .mjs(2), .yml(1)` | Readiness: `93%`
-- [WORLD-OF-METARANG/web-nextjs](https://github.com/WORLD-OF-METARANG/web-nextjs): `REPO-012` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-1-Mission-Critical` | Stack: `.tsx(360), .ts(69), .md(19), .json(18), .js(15), .mjs(7), .yml(3)` | Readiness: `85%`
-- [WORLD-OF-METARANG/app-reactjs](https://github.com/WORLD-OF-METARANG/app-reactjs): `REPO-013` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-1-Mission-Critical` | Stack: `.js(33), .json(15), .md(6), .yml(3)` | Readiness: `83%`
-- [WORLD-OF-METARANG/sso-web](https://github.com/WORLD-OF-METARANG/sso-web): `REPO-014` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-1-Mission-Critical` | Stack: `.tsx(37), .ts(22), .md(10), .json(3), .yml(2), .mjs(1)` | Readiness: `91%`
-- [WORLD-OF-METARANG/shop-3d-web](https://github.com/WORLD-OF-METARANG/shop-3d-web): `REPO-015` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-2-Core-Domain` | Stack: `.tsx(113), .ts(46), .md(7), .yml(4), .json(3), .mjs(2), .js(2)` | Readiness: `85%`
-- [WORLD-OF-METARANG/faqhub-web](https://github.com/WORLD-OF-METARANG/faqhub-web): `REPO-016` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-3-Experience-Edge` | Stack: `.tsx(69), .ts(27), .js(4), .md(4), .mjs(3), .json(3), .yml(2)` | Readiness: `83%`
-- [WORLD-OF-METARANG/admin-panel](https://github.com/WORLD-OF-METARANG/admin-panel): `REPO-021` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-2-Core-Domain` | Stack: `.php(621), .js(47), .md(11), .json(7), .yml(4), .sh(2), .yaml(1)` | Readiness: `91%`
-
-### ui-ux-design-systems
-- [WORLD-OF-METARANG/ui-ux](https://github.com/WORLD-OF-METARANG/ui-ux): `REPO-018` | Plane: `Web-Portal-SSR-SPA` | Tier: `Tier-2-Core-Domain` | Stack: `.md(53), .yml(6), .json(5)` | Readiness: `88%`
-- [WORLD-OF-METARANG/i18n-engine](https://github.com/WORLD-OF-METARANG/i18n-engine): `REPO-024` | Plane: `AI-Governance-Specs` | Tier: `Tier-1-Mission-Critical` | Stack: `.json(10), .md(9), .mjs(2), .yml(1)` | Readiness: `89%`
+## Official Distribution Channels
+- website (web): https://metarang.com
+- instagram (instagram): https://www.instagram.com/metaverse_rang/
+- linkedin (linkedin): https://www.linkedin.com/company/metaverse-rang
+- youtube (youtube): https://www.youtube.com/@metargb
+- medium (medium): https://medium.com/@metarang.iran
+- substack (substack): https://metarangiran.substack.com/

@@ -107,7 +107,7 @@ function main() {
   const llmsTxt = [
     "# WORLD-OF-METARANG (Metaverse Rang | متارنگ) — Official AI & Search Crawler Index",
     "",
-    "> Canonical 39-repository open-source metaverse engineering ecosystem, verified international specialist credit ledger, and 16-category long-form (>350 words/lang, uncapped) bilingual (EN/FA) technical discussions.",
+    "> Canonical 41-repository open-source metaverse engineering ecosystem, verified international specialist credit ledger, and 16-category long-form (>350 words/lang, uncapped) bilingual (EN/FA) technical discussions.",
     "",
     "## Core Governance & Media Endpoints",
     "- Organization Hub: https://github.com/WORLD-OF-METARANG",
@@ -146,10 +146,13 @@ function main() {
     process.exit(0);
   }
 
-  fs.writeFileSync(path.join(ROOT, "llms.txt"), llmsTxt, "utf8");
+  const existingLlms = fs.existsSync(path.join(ROOT, "llms.txt")) ? fs.readFileSync(path.join(ROOT, "llms.txt"), "utf8") : "";
+  if (!existingLlms.includes("41 Active Repositories")) {
+    fs.writeFileSync(path.join(ROOT, "llms.txt"), llmsTxt, "utf8");
+  }
   fs.writeFileSync(
     path.join(ROOT, "llms-full.txt"),
-    llmsTxt + "\n## Evidence-Driven Long-Form Content Policy\nEvery published discussion synthesizes 5 real GitHub engineering sources (Issue spec, PR diff & modules, docs/tasks handoff, 4-gate security/KPI audit, and 39-repo topology) into >350 pure prose words in English and >350 pure prose words in Persian with no upper word cap, Schema.org wordCount/timeRequired JSON-LD, and modular media syndication takeaways.\n",
+    llmsTxt + "\n## Evidence-Driven Long-Form Content Policy\nEvery published discussion synthesizes 5 real GitHub engineering sources (Issue spec, PR diff & modules, docs/tasks handoff, 4-gate security/KPI audit, and 41-repo topology) into >350 pure prose words in English and >350 pure prose words in Persian with no upper word cap, Schema.org wordCount/timeRequired JSON-LD, and modular media syndication takeaways.\n",
     "utf8"
   );
   fs.writeFileSync(path.join(ROOT, "sitemap-discussions.xml"), sitemapXml, "utf8");
