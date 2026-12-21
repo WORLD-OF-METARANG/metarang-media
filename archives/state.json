@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:00:39.232Z",
+  "updated_at": "2026-12-21T09:20:24.918Z",
   "live_threads": {
     "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
     "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
@@ -27,13 +27,13 @@
       "last_activity": "repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)"
     },
     "hosseinqadiri": {
-      "total": 159,
+      "total": 174,
       "breakdown": {
-        "bug_reported_verified": 3,
+        "bug_reported_verified": 4,
         "repo_star": 12,
         "discussion_created": 9
       },
-      "last_activity": "bug_reported_verified on task-hub (2026-12-21T05:42:57.302Z)"
+      "last_activity": "bug_reported_verified on task-hub (2026-12-21T09:20:24.918Z)"
     },
     "alizadeh1999": {
       "total": 30,
