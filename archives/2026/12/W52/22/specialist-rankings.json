@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T14:30:42.095Z",
+  "timestamp": "2026-12-22T15:30:40.174Z",
   "total_specialists": 8,
   "rankings": [
     {
@@ -17,8 +17,8 @@
     {
       "github": "world-of-metarang-governance-app[bot]",
       "citizen_id": "—",
-      "score": 125,
-      "last_activity": "bug_reported_verified on task-hub (2026-12-22T07:03:15.747Z)"
+      "score": 170,
+      "last_activity": "bug_reported_verified on task-hub (2026-12-22T15:10:35.172Z)"
     },
     {
       "github": "alizadeh1999",
