@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-22T09:30:33.816Z",
+  "timestamp": "2026-12-22T10:00:40.154Z",
   "channels": [
     {
       "id": "website",
       "platform": "web",
       "url": "https://metarang.com",
       "enabled": true,
-      "status": "ONLINE (200)",
-      "checked_at": "2026-12-22T09:30:33.816Z"
+      "status": "DEGRADED (522)",
+      "checked_at": "2026-12-22T10:00:40.154Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-22T09:30:33.816Z"
+      "checked_at": "2026-12-22T10:00:40.154Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-22T09:30:33.816Z"
+      "checked_at": "2026-12-22T10:00:40.154Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-22T09:30:33.816Z"
+      "checked_at": "2026-12-22T10:00:40.154Z"
     },
     {
       "id": "medium",
@@ -43,8 +43,8 @@
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
       "status": "ONLINE (RSS 200)",
-      "checked_at": "2026-12-22T09:30:33.816Z",
-      "latest_post": "When Families Enter the Metaverse: Why Is a “Family Dynasty” a Necessity?"
+      "checked_at": "2026-12-22T10:00:40.154Z",
+      "latest_post": "Contract-First Architecture at the Scale of 39 Repositories: How Did We Ensure the Integrity of 11…"
     },
     {
       "id": "substack",
@@ -53,7 +53,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-22T09:30:33.816Z"
+      "checked_at": "2026-12-22T10:00:40.154Z"
     }
   ]
 }
