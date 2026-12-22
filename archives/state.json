@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:30:41.198Z",
+  "updated_at": "2026-12-22T20:42:36.922Z",
   "live_threads": {
     "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
     "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
@@ -56,6 +56,13 @@
         "bug_reported_verified": 6
       },
       "last_activity": "bug_reported_verified on task-hub (2026-12-22T15:10:35.172Z)"
+    },
+    "theAwmin": {
+      "total": 15,
+      "breakdown": {
+        "bug_reported_verified": 1
+      },
+      "last_activity": "bug_reported_verified on i18n-engine (2026-12-22T20:42:36.922Z)"
     }
   },
   "last_archive_hash": "{\"ranked\":[{\"github\":\"hosseinqadiri\",\"citizen_id\":\"HM-2000001\",\"score\":134651.9000000003,\"last_activity\":\"bug_reported_verified on multiverse-foundation (2026-12-22T10:57:47.347Z)\"},{\"github\":\"theAwmin\",\"citizen_id\":\"HM-2000007\",\"score\":7030,\"last_activity\":\"PR merged on web-nextjs (2026-12-17T11:37:43Z)\"},{\"github\":\"world-of-metarang-governance-app[bot]\",\"citizen_id\":\"—\",\"score\":170,\"last_activity\":\"bug_reported_verified on task-hub (2026-12-22T15:10:35.172Z)\"},{\"github\":\"alizadeh1999\",\"citizen_id\":\"—\",\"score\":30,\"last_activity\":\"bug_reported_verified on shop-3d-web (2026-12-16T13:12:35.794Z)\"},{\"github\":\"parsabr80\",\"citizen_id\":\"—\",\"score\":2,\"last_activity\":\"repo_star on shop-3d-web (2026-12-10T19:11:45.125Z)\"},{\"github\":\"merhran-voxel\",\"citizen_id\":\"—\",\"score\":2,\"last_activity\":\"repo_star on app-reactjs (2026-12-13T10:23:58.578Z)\"},{\"github\":\"ParsaAbolhasani\",\"citizen_id\":\"—\",\"score\":2,\"last_activity\":\"repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)\"},{\"github\":\"tanin-enbesati\",\"citizen_id\":\"—\",\"score\":2,\"last_activity\":\"repo_star on shop-3d-web (2026-12-15T08:06:53.077Z)\"}],\"mediaStatuses\":[{\"id\":\"website\",\"platform\":\"web\",\"url\":\"https://metarang.com\",\"enabled\":true,\"status\":\"ONLINE (200)\"},{\"id\":\"instagram\",\"platform\":\"instagram\",\"handle\":\"@metaverse_rang\",\"url\":\"https://www.instagram.com/metaverse_rang/\",\"enabled\":true,\"status\":\"DEGRADED (429)\"},{\"id\":\"linkedin\",\"platform\":\"linkedin\",\"handle\":\"metaverse-rang\",\"url\":\"https://www.linkedin.com/company/metaverse-rang\",\"enabled\":true,\"status\":\"ONLINE (200)\"},{\"id\":\"youtube\",\"platform\":\"youtube\",\"handle\":\"@metargb\",\"url\":\"https://www.youtube.com/@metargb\",\"enabled\":true,\"status\":\"ONLINE (200)\"},{\"id\":\"medium\",\"platform\":\"medium\",\"handle\":\"@metarang.iran\",\"url\":\"https://medium.com/@metarang.iran\",\"enabled\":true,\"status\":\"ONLINE (RSS 200)\",\"latest_post\":\"Contract-First Architecture at the Scale of 39 Repositories: How Did We Ensure the Integrity of 11…\"},{\"id\":\"substack\",\"platform\":\"substack\",\"handle\":\"metarangiran\",\"url\":\"https://metarangiran.substack.com/\",\"enabled\":true,\"status\":\"DEGRADED (429)\"}]}"
