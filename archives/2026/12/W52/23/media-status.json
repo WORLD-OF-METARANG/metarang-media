@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T08:30:47.600Z",
+  "timestamp": "2026-12-23T09:30:33.648Z",
   "channels": [
     {
       "id": "website",
@@ -7,7 +7,7 @@
       "url": "https://metarang.com",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-23T08:30:47.600Z"
+      "checked_at": "2026-12-23T09:30:33.648Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-23T08:30:47.600Z"
+      "checked_at": "2026-12-23T09:30:33.648Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-23T08:30:47.600Z"
+      "checked_at": "2026-12-23T09:30:33.648Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-23T08:30:47.600Z"
+      "checked_at": "2026-12-23T09:30:33.648Z"
     },
     {
       "id": "medium",
@@ -43,7 +43,7 @@
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
       "status": "ONLINE (RSS 200)",
-      "checked_at": "2026-12-23T08:30:47.600Z",
+      "checked_at": "2026-12-23T09:30:33.648Z",
       "latest_post": "Contract-First Architecture at the Scale of 39 Repositories: How Did We Ensure the Integrity of 11…"
     },
     {
@@ -53,7 +53,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-23T08:30:47.600Z"
+      "checked_at": "2026-12-23T09:30:33.648Z"
     }
   ]
 }
