@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-23T10:00:33.556Z",
+  "timestamp": "2026-12-23T11:00:33.847Z",
   "total_specialists": 8,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
-      "score": 142034.20000000033,
-      "last_activity": "bug_reported_verified on task-hub (2026-12-23T08:26:48.376Z)"
+      "score": 142079.20000000033,
+      "last_activity": "bug_reported_verified on web-nextjs (2026-12-23T10:36:02.069Z)"
     },
     {
       "github": "theAwmin",
