@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-24T09:30:33.499Z",
-  "total_specialists": 8,
+  "timestamp": "2026-12-24T10:00:32.629Z",
+  "total_specialists": 9,
   "rankings": [
     {
       "github": "hosseinqadiri",
@@ -25,6 +25,12 @@
       "citizen_id": "—",
       "score": 30,
       "last_activity": "bug_reported_verified on shop-3d-web (2026-12-16T13:12:35.794Z)"
+    },
+    {
+      "github": "Ali0011k",
+      "citizen_id": "—",
+      "score": 15,
+      "last_activity": "bug_reported_verified on core-microservices (2026-12-24T09:49:34.145Z)"
     },
     {
       "github": "parsabr80",
