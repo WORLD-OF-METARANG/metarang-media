@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T17:30:33.105Z",
+  "timestamp": "2026-12-24T18:00:32.603Z",
   "channels": [
     {
       "id": "website",
       "platform": "web",
       "url": "https://metarang.com",
       "enabled": true,
-      "status": "DEGRADED (522)",
-      "checked_at": "2026-12-24T17:30:33.105Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-24T18:00:32.603Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-24T17:30:33.105Z"
+      "checked_at": "2026-12-24T18:00:32.603Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-24T17:30:33.105Z"
+      "checked_at": "2026-12-24T18:00:32.603Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-24T17:30:33.105Z"
+      "checked_at": "2026-12-24T18:00:32.603Z"
     },
     {
       "id": "medium",
@@ -42,8 +42,9 @@
       "handle": "@metarang.iran",
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
-      "status": "DEGRADED (429)",
-      "checked_at": "2026-12-24T17:30:33.105Z"
+      "status": "ONLINE (RSS 200)",
+      "checked_at": "2026-12-24T18:00:32.603Z",
+      "latest_post": "Quality Assurance Engineering for Scalable Frontends: A Deep Dive into the EP-NEXT-QA-00 Epic in…"
     },
     {
       "id": "substack",
@@ -52,7 +53,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-24T17:30:33.105Z"
+      "checked_at": "2026-12-24T18:00:32.603Z"
     }
   ]
 }
