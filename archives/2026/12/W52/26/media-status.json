@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T00:30:33.586Z",
+  "timestamp": "2026-12-26T01:30:33.219Z",
   "channels": [
     {
       "id": "website",
@@ -7,7 +7,7 @@
       "url": "https://metarang.com",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-26T00:30:33.586Z"
+      "checked_at": "2026-12-26T01:30:33.219Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-26T00:30:33.586Z"
+      "checked_at": "2026-12-26T01:30:33.219Z"
     },
     {
       "id": "linkedin",
@@ -24,8 +24,8 @@
       "handle": "metaverse-rang",
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
-      "status": "ONLINE (200)",
-      "checked_at": "2026-12-26T00:30:33.586Z"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-26T01:30:33.219Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-26T00:30:33.586Z"
+      "checked_at": "2026-12-26T01:30:33.219Z"
     },
     {
       "id": "medium",
@@ -43,7 +43,7 @@
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
       "status": "ONLINE (RSS 200)",
-      "checked_at": "2026-12-26T00:30:33.586Z",
+      "checked_at": "2026-12-26T01:30:33.219Z",
       "latest_post": "From Standards to Implementation: A Deep Dive into MR-NEXT-QA-01 and Quality Engineering in…"
     },
     {
@@ -53,7 +53,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-26T00:30:33.586Z"
+      "checked_at": "2026-12-26T01:30:33.219Z"
     }
   ]
 }
