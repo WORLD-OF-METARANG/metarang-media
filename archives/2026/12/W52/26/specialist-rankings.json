@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-26T04:00:33.183Z",
+  "timestamp": "2026-12-26T05:30:44.466Z",
   "total_specialists": 9,
   "rankings": [
     {
       "github": "hosseinqadiri",
       "citizen_id": "HM-2000001",
-      "score": 148762.80000000037,
+      "score": 149156.60000000036,
       "last_activity": "bug_reported_verified on audit-engine (2026-12-23T11:07:16.330Z)"
     },
     {
@@ -16,8 +16,8 @@
     },
     {
       "github": "world-of-metarang-governance-app[bot]",
-      "citizen_id": "—",
-      "score": 260,
+      "citizen_id": "HM-2000001",
+      "score": 653.7,
       "last_activity": "bug_reported_verified on task-hub (2026-12-24T14:30:29.911Z)"
     },
     {
