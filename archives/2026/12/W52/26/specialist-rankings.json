@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-26T15:00:33.948Z",
-  "total_specialists": 9,
+  "timestamp": "2026-12-26T15:30:33.184Z",
+  "total_specialists": 10,
   "rankings": [
     {
       "github": "hosseinqadiri",
@@ -31,6 +31,12 @@
       "citizen_id": "—",
       "score": 15,
       "last_activity": "bug_reported_verified on core-microservices (2026-12-24T09:49:34.145Z)"
+    },
+    {
+      "github": "ablfzlw",
+      "citizen_id": "—",
+      "score": 15,
+      "last_activity": "bug_reported_verified on token-psc (2026-12-26T15:06:01.938Z)"
     },
     {
       "github": "parsabr80",
