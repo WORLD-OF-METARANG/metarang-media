@@ -9,7 +9,7 @@
     "lint": "node scripts/build-seo-geo-index.mjs --check",
     "typecheck": "node scripts/build-seo-geo-index.mjs --check",
     "pretest": "npm run build",
-    "test": "node --test tests/media-seo-geo.test.mjs"
+    "test": "node --test tests/media-seo-geo.test.mjs tests/metarang-core-workflow.test.mjs"
   },
   "engines": {
     "node": ">=22.0.0"
