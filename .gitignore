@@ -1,2 +1,19 @@
+# Node & runtime logs
 node_modules/
 *.log
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Secrets & environment variables
+.env
+.env*
+!.env.example
+
+# OS & temporary scratch artifacts
+.DS_Store
+Thumbs.db
+*.tmp
