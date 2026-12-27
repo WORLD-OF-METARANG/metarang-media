@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:46:33.360Z",
+  "updated_at": "2026-12-27T22:46:35.596Z",
   "live_threads": {
     "specialist_rankings_id": "D_kwDOWLHJMM4Ar339",
     "active_media_status_id": "D_kwDOWLHJMM4Ar33-"
@@ -27,13 +27,13 @@
       "last_activity": "repo_star on contracts-citizen-levels (2026-12-14T00:48:12.976Z)"
     },
     "hosseinqadiri": {
-      "total": 324,
+      "total": 339,
       "breakdown": {
-        "bug_reported_verified": 14,
+        "bug_reported_verified": 15,
         "repo_star": 12,
         "discussion_created": 9
       },
-      "last_activity": "bug_reported_verified on executive-specs (2026-12-27T22:46:33.360Z)"
+      "last_activity": "bug_reported_verified on ci-actions (2026-12-27T22:46:35.596Z)"
     },
     "alizadeh1999": {
       "total": 30,
