@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T20:30:51.532Z",
+  "timestamp": "2026-12-28T21:00:43.520Z",
   "channels": [
     {
       "id": "website",
       "platform": "web",
       "url": "https://metarang.com",
       "enabled": true,
-      "status": "DEGRADED (522)",
-      "checked_at": "2026-12-28T20:30:51.532Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-28T21:00:43.520Z"
     },
     {
       "id": "instagram",
@@ -16,7 +16,7 @@
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-28T20:30:51.532Z"
+      "checked_at": "2026-12-28T21:00:43.520Z"
     },
     {
       "id": "linkedin",
@@ -24,8 +24,8 @@
       "handle": "metaverse-rang",
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
-      "status": "DEGRADED (429)",
-      "checked_at": "2026-12-28T20:30:51.532Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2026-12-28T21:00:43.520Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2026-12-28T20:30:51.532Z"
+      "checked_at": "2026-12-28T21:00:43.520Z"
     },
     {
       "id": "medium",
@@ -42,9 +42,8 @@
       "handle": "@metarang.iran",
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
-      "status": "ONLINE (RSS 200)",
-      "checked_at": "2026-12-28T20:30:51.532Z",
-      "latest_post": "Quality Assurance at the Data Exchange Boundary: An In-Depth Review of the Open MR-NEXT-QA-04-API…"
+      "status": "DEGRADED (429)",
+      "checked_at": "2026-12-28T21:00:43.520Z"
     },
     {
       "id": "substack",
@@ -53,7 +52,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2026-12-28T20:30:51.532Z"
+      "checked_at": "2026-12-28T21:00:43.520Z"
     }
   ]
 }
