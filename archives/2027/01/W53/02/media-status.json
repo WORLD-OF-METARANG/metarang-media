@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T14:30:34.023Z",
+  "timestamp": "2027-01-02T15:00:33.498Z",
   "channels": [
     {
       "id": "website",
@@ -7,7 +7,7 @@
       "url": "https://metarang.com",
       "enabled": true,
       "status": "DEGRADED (522)",
-      "checked_at": "2027-01-02T14:30:34.023Z"
+      "checked_at": "2027-01-02T15:00:33.498Z"
     },
     {
       "id": "instagram",
@@ -15,8 +15,8 @@
       "handle": "@metaverse_rang",
       "url": "https://www.instagram.com/metaverse_rang/",
       "enabled": true,
-      "status": "DEGRADED (429)",
-      "checked_at": "2027-01-02T14:30:34.023Z"
+      "status": "ONLINE (200)",
+      "checked_at": "2027-01-02T15:00:33.498Z"
     },
     {
       "id": "linkedin",
@@ -25,7 +25,7 @@
       "url": "https://www.linkedin.com/company/metaverse-rang",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2027-01-02T14:30:34.023Z"
+      "checked_at": "2027-01-02T15:00:33.498Z"
     },
     {
       "id": "youtube",
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/@metargb",
       "enabled": true,
       "status": "ONLINE (200)",
-      "checked_at": "2027-01-02T14:30:34.023Z"
+      "checked_at": "2027-01-02T15:00:33.498Z"
     },
     {
       "id": "medium",
@@ -43,7 +43,7 @@
       "url": "https://medium.com/@metarang.iran",
       "enabled": true,
       "status": "ONLINE (RSS 200)",
-      "checked_at": "2027-01-02T14:30:34.023Z",
+      "checked_at": "2027-01-02T15:00:33.498Z",
       "latest_post": "Managing Dependency Chains in Frontend Quality Assurance: An In-Depth Review of MR-NEXT-QA-02B…"
     },
     {
@@ -53,7 +53,7 @@
       "url": "https://metarangiran.substack.com/",
       "enabled": true,
       "status": "DEGRADED (429)",
-      "checked_at": "2027-01-02T14:30:34.023Z"
+      "checked_at": "2027-01-02T15:00:33.498Z"
     }
   ]
 }
